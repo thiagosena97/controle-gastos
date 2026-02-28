@@ -1,0 +1,18 @@
+export const ERROR_MESSAGES = {
+  INVALID_MONEY: 'Valor monetário inválido. Use valores em centavos (inteiro positivo).',
+  INVALID_PERCENTAGE: 'Percentual inválido. Use valores em pontos base (0-10000).',
+  INVALID_EMAIL: 'Email inválido.',
+  INVALID_MONTH_YEAR: 'Mês/Ano inválido.',
+  INVALID_TRANSACTION_TYPE: 'Tipo de transação deve ser "receita" ou "despesa".',
+  BUDGET_EXCEEDED: 'Orçamento excedido para esta categoria.',
+  CATEGORY_NOT_FOUND: 'Categoria não encontrada.',
+  TRANSACTION_NOT_FOUND: 'Transação não encontrada.',
+  INSTALLMENT_NOT_FOUND: 'Parcelamento não encontrado.',
+  BUDGET_NOT_FOUND: 'Orçamento não encontrado.',
+  AUTH_INVALID_CREDENTIALS: 'Email ou senha inválidos.',
+  AUTH_USER_NOT_FOUND: 'Usuário não encontrado.',
+  AUTH_EMAIL_TAKEN: 'Este email já está cadastrado.',
+  AUTH_WEAK_PASSWORD: 'A senha deve ter pelo menos 6 caracteres.',
+  REQUIRED_FIELD: 'Campo obrigatório.',
+  GENERIC_ERROR: 'Ocorreu um erro inesperado. Tente novamente.',
+} as const;
